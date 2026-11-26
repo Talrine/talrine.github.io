@@ -169,6 +169,15 @@ img { max-width: 100%; }
 .prose p, .prose li { color: var(--ink-soft); font-size: 15px; line-height: 1.85; }
 .prose a { color: var(--blue); }
 .legal-date { margin: 0 0 34px; color: var(--muted); font-size: 13px; }
+.legal-prose { width: min(72ch, calc(100% - 48px)); }
+.legal-prose h1 { letter-spacing: -.03em; }
+.legal-prose p, .legal-prose li { font-size: 16px; overflow-wrap: anywhere; }
+.legal-prose .legal-date { color: var(--ink-soft); font-size: 14px; }
+.legal-prose a { color: var(--blue-deep); text-underline-offset: .2em; }
+.legal-prose a:focus-visible { outline: 2px solid var(--blue-deep); outline-offset: 4px; }
+.legal-prose ::selection { color: var(--ink); background: #dce8ff; }
+.legal-navigation { display: flex; flex-wrap: wrap; gap: 12px 24px; padding-bottom: 24px; border-bottom: 1px solid var(--line); font-size: 15px; }
+.legal-prose li + li { margin-top: 12px; }
 .contact-card { display: grid; grid-template-columns: 1.1fr .9fr; gap: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 26px; background: white; box-shadow: var(--shadow); }
 .contact-card > div { min-height: 390px; padding: 46px; }
 .contact-card > div:last-child { background: #0c1932; color: white; }
