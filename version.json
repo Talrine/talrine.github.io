@@ -1,9 +1,9 @@
 {
   "schema": "talrine.version/v1",
   "application": "official-web",
-  "semanticVersion": "0.1.2",
-  "buildNumber": "20261226.173012",
-  "releaseId": "v0.1.2-build.20261226.173012-4e18f45",
-  "gitSha": "4e18f4581e4e2066d0c46937e3d8d0076d2dc747",
-  "builtAt": "2026-12-26T17:30:12Z"
+  "semanticVersion": "0.2.0",
+  "buildNumber": "20261227.144655",
+  "releaseId": "v0.2.0-build.20261227.144655-e4cbc28",
+  "gitSha": "e4cbc281c2074810d433264c80024870d628a3a6",
+  "builtAt": "2026-12-27T14:46:55Z"
 }
